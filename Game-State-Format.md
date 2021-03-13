@@ -1,6 +1,6 @@
 # Game State
 The game state is a JSON object in the following format:
-```json
+```python
 { 
         "sent": "2012-04-23T18:25:43.511Z",
 	"players": [
