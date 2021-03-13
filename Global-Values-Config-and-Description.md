@@ -21,3 +21,6 @@ These are the constants for the physics of the game.
 `gravityStrength`: the acceleration due to gravity, in units per game second squared
 
 `dragFactor`: a constant controlling the effects of drag, akin to the density of air.
+
+# Current Values
+The current values are the ones found in `src/test/resources/gameConfig.json` and `src/test/resources/physicsModel.json`.
