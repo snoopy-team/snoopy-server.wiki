@@ -3,7 +3,7 @@ The game state is a JSON object in the following format:
 ```python
 { 
         "sent": "2012-04-23T18:25:43.511Z",
-	"rockets": [
+	"players": [
 		{
 			"position": [x, y],
 			"velocity": [vx, vy],
