@@ -37,7 +37,7 @@ The types of the individual fields is described  below.
 Individual matches will define a playing field `(width, height)`, with both `width` and `height` some positive real number. Coordinates are `(x, y)`, with `0 <= x <= width` and `0 <= y <= height`, in Cartesian coordinates: `(0, 0)` is the lower-right corner of the playing field. The correspondence between playing field and viewport is unspecified. 
 
 ### `vx, vy, ax, ay`: Vectors
-These are also in Cartesian coordinates, in the same system as `x` and `y`, but unlike those these are signed. `vx = -1` means the object is traveling 1 unit per game second to the left. `ay = 1` implies that the object is accelerating upwards, not accounting for gravity, at 1 unit per second per second.
+These are also in Cartesian coordinates, in the same system as `x` and `y`, but unlike those these are signed. `vx = -1` means the object is traveling 1 unit per game second to the left. `ay = 1` implies that the object is accelerating upwards, not accounting for gravity, at 1 unit per game second per game second.
 
 ### `angle`: Angle
 Angles are in radians.
