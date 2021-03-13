@@ -15,10 +15,8 @@ The game state is a JSON object in the following format:
 	]
 	"bullets": [
 		{
-			{
-				"position": [x, y],
-				"velocity": [vx, vy]]
-			}
+			"position": [x, y],
+			"velocity": [vx, vy]]
 		},
 		...
 	]
