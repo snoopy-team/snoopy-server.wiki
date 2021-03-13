@@ -23,4 +23,4 @@ These are the constants for the physics of the game.
 `dragFactor`: a constant controlling the effects of drag, akin to the density of air.
 
 # Current Values
-The current values are the ones found in `src/test/resources/gameConfig.json` and `src/test/resources/physicsModel.json`.
+The current values are the ones found in [`src/test/resources/gameConfig.json`](https://github.com/snoopy-team/snoopy-server/blob/main/src/main/resources/gameConfig.json) and [`src/test/resources/physicsModel.json`](https://github.com/snoopy-team/snoopy-server/blob/main/src/main/resources/physicsModel.json).
