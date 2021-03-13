@@ -1,5 +1,7 @@
 The global game constants are being read in from a JSON file, one for physics and the other for game constants and controls. This page describes those constants and what they do.
 
+The Java server reads these in as JSON files.
+
 # `GameConfig`: Global Game Constants
 These are constants for controls and graphics.
 
