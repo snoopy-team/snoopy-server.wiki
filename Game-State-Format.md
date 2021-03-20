@@ -29,6 +29,8 @@ The game state is a JSON object in the following format:
 
 ## Meaning
  - `sent` describes the time at which the game state was sent to the frontend
+ - `status` describes whether the game is ongoing and, if not, who won
+ - `t` is the current game time
  - `players` is a list describing each of the game agents in turn.
  - `bullets` is a list of the same length as `players` describing each of the bullets currently on screen fired by the corresponding player.
 
@@ -51,6 +53,9 @@ Angles are in radians.
 
 ### `sent`: Timestamp
 This describes the time the server sent the game state. It is in ISO 8601 format.
+
+### `status`: Status
+This is right now just "ongoing" or "over", although in the future more detailed information might be included.
 
 ### `t`: Game Time
 This describes the moment in time that the state represents, in game seconds.
