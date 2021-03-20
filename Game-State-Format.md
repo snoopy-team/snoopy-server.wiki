@@ -14,14 +14,16 @@ The game state is a JSON object in the following format:
 		}, 
 		...
 	]
-	"bullets": [
+	"bullets": [[
 		{
 			"position": [x, y],
 			"velocity": [vx, vy]]
 		},
 		...
-	]
-}
+	], 
+        ...
+        ]
+} 
 ```
 
 ## Meaning
