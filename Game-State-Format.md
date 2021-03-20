@@ -27,7 +27,7 @@ The game state is a JSON object in the following format:
 ## Meaning
  - `sent` describes the time at which the game state was sent to the frontend
  - `players` is a list describing each of the game agents in turn.
- - `bullets` is a list describing each of the bullets currently on screen.
+ - `bullets` is a list of the same length as `players` describing each of the bullets currently on screen fired by the corresponding player.
 
 ## Types
 
