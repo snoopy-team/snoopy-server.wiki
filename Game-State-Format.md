@@ -3,6 +3,7 @@ The game state is a JSON object in the following format:
 ```python
 { 
         "sent": "2012-04-23T18:25:43.511Z",
+        "t": 2.3,
 	"players": [
 		{
 			"position": [x, y],
@@ -47,3 +48,6 @@ Angles are in radians.
 
 ### `sent`: Timestamp
 This describes the time the server sent the game state. It is in ISO 8601 format.
+
+### `t`: Game Time
+This describes the moment in time that the state represents, in game seconds.
