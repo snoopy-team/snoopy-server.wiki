@@ -5,26 +5,35 @@ The game state is a JSON object in the following format:
         "sent": "2012-04-23T18:25:43.511Z",
         "status": "ongoing",
         "t": 2.3,
-	"players": [
-		{
+	"players": {
+		"0": {
 			"position": [x, y],
 			"velocity": [vx, vy],
 			"acceleration": [ax, ay],
 			"orientation": angle,
 			"cooldown": s
-		}, 
-		...
-	]
-	"bullets": [[
-		{
+		},
+		"1": {
 			"position": [x, y],
-			"velocity": [vx, vy]]
+			"velocity": [vx, vy],
+			"acceleration": [ax, ay],
+			"orientation": angle,
+			"cooldown": s
 		},
 		...
-	], 
-        ...
-        ]
-} 
+	}
+	"bullets": {
+		"0":[{
+			"position": [x, y],
+			"velocity": [vx, vy]]
+		},...]
+		"1":[{
+			"position": [x, y],
+			"velocity": [vx, vy]]
+		}, ...]
+		...
+	}
+}
 ```
 
 ## Meaning
